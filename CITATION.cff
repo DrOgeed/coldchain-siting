@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "coldchain-siting: open decision support for siting cold chain hubs in sub-Saharan Africa"
+version: 0.1.0
+date-released: 2026-12-07
+license: Apache-2.0
+repository-code: "https://github.com/DrOgeed/coldchain-siting"
+authors:
+  - family-names: Ogeto
+    given-names: Edwin Mwema
+    email: ogetoedwin3@gmail.com
+keywords:
+  - cold chain
+  - facility location
+  - post-harvest loss
+  - vaccine cold chain
+  - Kenya
+  - decision support

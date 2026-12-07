@@ -1,0 +1,7 @@
+coldchain-siting
+Copyright 2026 Edwin Mwema Ogeto
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Data in data/reference/kenya_counties.csv lists Kenya's 47 counties and their headquarters towns, which are
+public facts. Data in data/demo/ is synthetic.

@@ -1,0 +1,282 @@
+# Kenya demo configuration.
+#
+# Parameter values are priors for testing the model, drawn from the ranges in
+# docs/assumptions.md. Input tables are SYNTHETIC (demo: true). Replace both
+# before using results. Money is in Kenya shillings (KES) unless marked USD.
+
+country: Kenya
+iso3: KEN
+admin_level_name: county
+demo: true
+capture_share_theta: 0.40   # share of a user's gross cooling value they will pay; potato WTP evidence implies well below 1
+
+commodities:
+  vegetables:
+    marketed_share: 0.70
+    cold_responsive_share: 0.60
+    adoption_share: 0.10
+    seasonal_profile: [8, 7, 9, 10, 9, 7, 8, 9, 8, 9, 10, 9]
+    holding_days: 4
+    loss_without_cooling: 0.30
+    loss_with_cooling: 0.10
+    price_per_t: 60000
+    capturable_spread_per_t: 4000
+    handling_cost_per_t: 1500
+    tariff_per_t_day: 1200
+    tonnes_marketed_per_user_year: 3
+    women_user_share: 0.60
+  fruit:
+    marketed_share: 0.80
+    cold_responsive_share: 0.50
+    adoption_share: 0.08
+    seasonal_profile: [14, 12, 8, 5, 4, 5, 6, 6, 7, 9, 11, 13]
+    holding_days: 7
+    loss_without_cooling: 0.35
+    loss_with_cooling: 0.12
+    price_per_t: 40000
+    capturable_spread_per_t: 5000
+    handling_cost_per_t: 1500
+    tariff_per_t_day: 700
+    tonnes_marketed_per_user_year: 4
+    women_user_share: 0.50
+  potato:
+    marketed_share: 0.60
+    cold_responsive_share: 0.40
+    adoption_share: 0.05
+    seasonal_profile: [6, 14, 14, 6, 4, 6, 13, 14, 8, 5, 5, 5]
+    holding_days: 60
+    loss_without_cooling: 0.20
+    loss_with_cooling: 0.06
+    price_per_t: 30000
+    capturable_spread_per_t: 8000
+    handling_cost_per_t: 1000
+    tariff_per_t_day: 40
+    tonnes_marketed_per_user_year: 4
+    women_user_share: 0.40
+  dairy:
+    marketed_share: 0.70
+    cold_responsive_share: 0.80
+    adoption_share: 0.15
+    seasonal_profile: [7, 6, 8, 10, 11, 9, 8, 8, 7, 8, 10, 8]
+    holding_days: 1
+    loss_without_cooling: 0.15
+    loss_with_cooling: 0.03
+    price_per_t: 50000
+    capturable_spread_per_t: 0
+    handling_cost_per_t: 500
+    tariff_per_t_day: 2000
+    tonnes_marketed_per_user_year: 2
+    women_user_share: 0.50
+  fish:
+    marketed_share: 0.90
+    cold_responsive_share: 0.90
+    adoption_share: 0.20
+    seasonal_profile: [9, 9, 8, 7, 7, 8, 9, 9, 9, 8, 8, 9]
+    holding_days: 3
+    loss_without_cooling: 0.30
+    loss_with_cooling: 0.08
+    price_per_t: 250000
+    capturable_spread_per_t: 10000
+    handling_cost_per_t: 3000
+    tariff_per_t_day: 3000
+    tonnes_marketed_per_user_year: 1.5
+    women_user_share: 0.70
+  meat:
+    marketed_share: 0.90
+    cold_responsive_share: 0.70
+    adoption_share: 0.10
+    seasonal_profile: [10, 10, 10, 7, 6, 7, 8, 10, 10, 8, 7, 7]
+    holding_days: 3
+    loss_without_cooling: 0.12
+    loss_with_cooling: 0.03
+    price_per_t: 500000
+    capturable_spread_per_t: 0
+    handling_cost_per_t: 3000
+    tariff_per_t_day: 4000
+    tonnes_marketed_per_user_year: 5
+    women_user_share: 0.20
+
+technologies:
+  solar_room_5t:
+    energy: solar
+    capacity_t: 5
+    capex_usd: 30000
+    fixed_opex_per_year: 300000
+    energy_kwh_per_t_day: 2.5
+    lifetime_years: 10
+    refrigerant: R290
+    refrigerant_gwp: 3
+    refrigerant_charge_kg: 1.0
+    annual_leak_rate: 0.05
+    holdover_hours: 24
+    commodities: [vegetables, fruit, potato, fish, meat]
+    design_solar_kwh_per_kwp_day: 4.5
+    relocatable: true
+  grid_room_20t:
+    energy: grid
+    capacity_t: 20
+    capex_usd: 45000
+    fixed_opex_per_year: 600000
+    energy_kwh_per_t_day: 1.5
+    lifetime_years: 15
+    refrigerant: R404A
+    refrigerant_gwp: 3922
+    refrigerant_charge_kg: 8
+    annual_leak_rate: 0.15
+    holdover_hours: 6
+    commodities: [vegetables, fruit, potato, fish, meat]
+  hybrid_room_20t:
+    energy: hybrid
+    capacity_t: 20
+    capex_usd: 70000
+    fixed_opex_per_year: 650000
+    energy_kwh_per_t_day: 1.5
+    lifetime_years: 15
+    refrigerant: R290
+    refrigerant_gwp: 3
+    refrigerant_charge_kg: 2.5
+    annual_leak_rate: 0.05
+    holdover_hours: 12
+    commodities: [vegetables, fruit, potato, fish, meat]
+  grid_store_100t:
+    energy: grid
+    capacity_t: 100
+    capex_usd: 180000
+    fixed_opex_per_year: 2400000
+    energy_kwh_per_t_day: 1.0
+    lifetime_years: 20
+    refrigerant: R744
+    refrigerant_gwp: 1
+    refrigerant_charge_kg: 30
+    annual_leak_rate: 0.10
+    holdover_hours: 8
+    commodities: [vegetables, fruit, potato, fish, meat]
+
+  milk_cooler_3000l:
+    energy: grid
+    capacity_t: 3
+    capex_usd: 15000
+    fixed_opex_per_year: 250000
+    energy_kwh_per_t_day: 10
+    lifetime_years: 12
+    refrigerant: R290
+    refrigerant_gwp: 3
+    refrigerant_charge_kg: 1.5
+    annual_leak_rate: 0.05
+    holdover_hours: 4
+    commodities: [dairy]
+
+profiles:
+  investor:
+    objective: return
+    discount_rate: 0.20
+    horizon_years: 10
+    grant_share_of_capex: 0.0
+    usd_debt_share: 0.3
+    fx_depreciation_per_year: 0.04
+    viability_buffer: 0.15
+    debt_share: 0.6
+    debt_rate: 0.18
+    debt_tenor_years: 5
+    budget_local: 150000000
+  startup:
+    objective: return
+    discount_rate: 0.25
+    horizon_years: 8
+    grant_share_of_capex: 0.20
+    viability_buffer: 0.10
+    max_sites: 5
+  dfi:
+    objective: impact
+    discount_rate: 0.10
+    horizon_years: 15
+    grant_share_of_capex: 0.30
+    viability_buffer: 0.05
+  government:
+    objective: impact
+    discount_rate: 0.08
+    horizon_years: 15
+    grant_share_of_capex: 0.50
+    viability_buffer: 0.0
+    require_anchor_offtaker: true
+    min_sites_per_county_group:
+      arid: 2
+
+screening:
+  max_travel_minutes_to_road: 120
+  exclude_protected: true
+  exclude_flood_prone: true
+  max_security_index: 0.8
+  min_surplus_in_catchment_t: 100
+
+spatial:
+  catchment_minutes: 120
+  huff_beta_per_min: 0.02
+  outside_option_utility: 1.0
+  circuity: 1.35
+  speed_kmh_paved: 50
+  speed_kmh_unpaved: 25
+  rainy_months: [3, 4, 5, 10, 11, 12]
+  rainy_unpaved_slowdown: 1.5
+  no_anchor_capture_multiplier: 0.5
+
+energy:
+  grid_tariff_per_kwh: 25
+  diesel_cost_per_kwh: 60
+  grid_ef_kgco2_per_kwh: 0.10
+  diesel_ef_kgco2_per_kwh: 0.80
+  spoilage_share_per_outage_hour_beyond_holdover: 0.002
+
+finance:
+  currency: KES
+  fx_per_usd: 129
+  ramp_up: [0.5, 0.75]
+  tax_rate: 0.0
+
+uncertainty:
+  draws: 300
+  seed: 42
+  surplus_sigma: 0.30
+  price_sigma: 0.20
+  surplus_price_correlation: -0.5
+  theta_alpha: 4
+  theta_beta: 6
+  beta_range: [0.7, 1.3]
+  capex_triangular: [0.9, 1.0, 1.4]
+  discount_rate_spread: 0.04
+  outage_multiplier_range: [0.5, 2.0]
+  fx_depreciation_range: [0.0, 0.10]
+
+health:
+  ilr_min_power_hours: 8
+  sdd_cost_usd: 6000
+  ilr_cost_usd: 3000
+  service_max_minutes: 240
+  max_service_centres: 10
+  zero_dose_weight: 1.0
+
+county_groups:
+  arid: [Turkana, Marsabit, Wajir, Mandera, Garissa, Isiolo, Samburu, Tana River, Baringo, West Pokot]
+
+soft_criteria_weights:
+  equity_index: 0.35
+  food_insecurity: 0.30
+  climate_vulnerability: 0.20
+  women_participation: 0.15
+weights_registered_by: "DEMO placeholder, not elicited"
+weights_registered_on: "2026-12-07"
+
+data_layers:
+  - {name: production by supply point, source: synthetic generator, license: CC-BY-4.0, vintage_year: 2026, quality: 0.1, synthetic: true, effective_resolution: county-scale jitter}
+  - {name: candidate sites, source: synthetic generator, license: CC-BY-4.0, vintage_year: 2026, quality: 0.1, synthetic: true}
+  - {name: existing hubs, source: synthetic generator, license: CC-BY-4.0, vintage_year: 2026, quality: 0.1, synthetic: true}
+  - {name: county headquarters, source: public reference, license: public facts, vintage_year: 2026, quality: 0.9, synthetic: false, effective_resolution: point}
+  - {name: travel time, source: built-in distance estimator, license: n/a, vintage_year: 2026, quality: 0.3, synthetic: false, effective_resolution: straight line x circuity}
+
+data_paths:
+  supply: ../data/demo/supply.csv
+  sites: ../data/demo/sites.csv
+  existing_hubs: ../data/demo/existing_hubs.csv
+  facilities: ../data/demo/facilities.csv
+  service_centres: ../data/demo/service_centres.csv
+  soft_criteria: ../data/demo/soft_criteria.csv
