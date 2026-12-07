@@ -1,0 +1,66 @@
+site_id,name,county,lat,lon,anchor_offtaker,rationale,paved_share,minutes_to_road,grid_access,outage_hours_per_day,solar_kwh_per_kwp_day,security_index,flood_prone,protected,technician_hours,ground_truthed
+KE001-S1,Mombasa town,Mombasa,-4.0435,39.6682,1,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE002-S1,Kwale town,Kwale,-4.1816,39.4606,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE003-S1,Kilifi town,Kilifi,-3.6305,39.8499,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE004-S1,Hola town,Tana River,-1.5,40.0333,0,county headquarters,0.8,5,1,2.0,6.2,0.4,0,0,1.0,0
+KE005-S1,Lamu town,Lamu,-2.2717,40.902,0,county headquarters,0.8,5,1,2.0,6.2,0.6,0,0,1.0,0
+KE006-S1,Wundanyi town,Taita Taveta,-3.4,38.36,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE007-S1,Garissa town,Garissa,-0.4532,39.6461,0,county headquarters,0.5,5,1,2.0,6.8,0.6,0,0,1.0,0
+KE008-S1,Wajir town,Wajir,1.7471,40.0573,0,county headquarters,0.5,5,1,4.0,6.8,0.6,0,0,1.0,0
+KE009-S1,Mandera town,Mandera,3.9373,41.8569,0,county headquarters,0.5,5,1,4.0,6.8,0.75,0,0,1.0,0
+KE010-S1,Marsabit town,Marsabit,2.3346,37.9909,0,county headquarters,0.5,5,1,4.0,6.8,0.5,0,0,1.0,0
+KE011-S1,Isiolo town,Isiolo,0.3546,37.5822,0,county headquarters,0.5,5,1,2.0,6.8,0.4,0,0,1.0,0
+KE012-S1,Meru town,Meru,0.0463,37.6559,1,county headquarters,0.8,5,1,2.0,7.0,0.15,0,0,1.0,0
+KE013-S1,Chuka town,Tharaka-Nithi,-0.3333,37.65,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE014-S1,Embu town,Embu,-0.5389,37.4596,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE015-S1,Kitui town,Kitui,-1.3667,38.0106,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE016-S1,Machakos town,Machakos,-1.5177,37.2634,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE017-S1,Wote town,Makueni,-1.7833,37.6333,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE018-S1,Ol Kalou town,Nyandarua,-0.2667,36.3833,1,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE019-S1,Nyeri town,Nyeri,-0.4201,36.9476,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE020-S1,Kerugoya town,Kirinyaga,-0.4989,37.2803,1,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE021-S1,Murang'a town,Murang'a,-0.721,37.1526,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE022-S1,Kiambu town,Kiambu,-1.1714,36.8356,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE023-S1,Lodwar town,Turkana,3.1191,35.5973,0,county headquarters,0.5,5,1,4.0,6.8,0.5,0,0,1.0,0
+KE024-S1,Kapenguria town,West Pokot,1.2389,35.1119,0,county headquarters,0.8,5,1,4.0,5.5,0.5,0,0,1.0,0
+KE025-S1,Maralal town,Samburu,1.0968,36.698,0,county headquarters,0.5,5,1,4.0,6.8,0.5,0,0,1.0,0
+KE026-S1,Kitale town,Trans Nzoia,1.0157,35.0062,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE027-S1,Eldoret town,Uasin Gishu,0.5143,35.2698,1,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE028-S1,Iten town,Elgeyo-Marakwet,0.6703,35.5081,0,county headquarters,0.8,5,1,2.0,5.5,0.35,0,0,1.0,0
+KE029-S1,Kapsabet town,Nandi,0.2039,35.105,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE030-S1,Kabarnet town,Baringo,0.4919,35.743,0,county headquarters,0.8,5,1,2.0,5.5,0.5,0,0,1.0,0
+KE031-S1,Rumuruti town,Laikipia,0.2727,36.5381,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE032-S1,Nakuru town,Nakuru,-0.3031,36.08,1,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE033-S1,Narok town,Narok,-1.0876,35.8711,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE034-S1,Kajiado town,Kajiado,-1.8524,36.7768,0,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE035-S1,Kericho town,Kericho,-0.3689,35.2863,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE036-S1,Bomet town,Bomet,-0.7813,35.3416,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE037-S1,Kakamega town,Kakamega,0.2827,34.7519,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE038-S1,Mbale town,Vihiga,0.0833,34.7167,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE039-S1,Bungoma town,Bungoma,0.5635,34.5606,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE040-S1,Busia town,Busia,0.4608,34.1115,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE041-S1,Siaya town,Siaya,0.0612,34.2881,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE042-S1,Kisumu town,Kisumu,-0.0917,34.768,1,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE043-S1,Homa Bay town,Homa Bay,-0.5273,34.4571,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE044-S1,Migori town,Migori,-1.0634,34.4731,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE045-S1,Kisii town,Kisii,-0.6817,34.7667,1,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE046-S1,Nyamira town,Nyamira,-0.5633,34.9358,0,county headquarters,0.8,5,1,2.0,5.5,0.15,0,0,1.0,0
+KE047-S1,Nairobi town,Nairobi,-1.2921,36.8219,1,county headquarters,0.8,5,1,2.0,6.2,0.15,0,0,1.0,0
+KE019-S2,Karatina market,Nyeri,-0.483,37.128,1,rural wholesale market,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE022-S2,Githurai market,Kiambu,-1.2,36.91,1,peri-urban wholesale market,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE020-S2,Wanguru (Mwea),Kirinyaga,-0.69,37.36,0,Mwea tomato basin,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE034-S2,Loitokitok,Kajiado,-2.93,37.51,0,tomato zone,0.5,15,1,2.0,6.2,0.15,0,0,3.0,0
+KE006-S2,Taveta,Taita Taveta,-3.4,37.68,0,tomato zone,0.5,15,1,2.0,6.2,0.15,0,0,3.0,0
+KE034-S3,Kitengela,Kajiado,-1.474,36.96,0,SokoFresh site,0.5,15,1,2.0,6.2,0.15,0,0,3.0,0
+KE032-S2,Molo,Nakuru,-0.25,35.73,0,potato zone,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE012-S2,Ngusishi (Timau),Meru,0.09,37.24,0,idle MSEA store: rehabilitation candidate,0.5,15,1,2.0,7.0,0.15,0,0,3.0,0
+KE018-S2,Ol Kalou store,Nyandarua,-0.27,36.38,1,idle MSEA store: rehabilitation candidate,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE044-S2,Sori Beach,Migori,-0.85,34.13,0,idle fish plant: rehabilitation candidate,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE041-S2,Luanda K'Otieno,Siaya,-0.08,34.42,0,public fish plant,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE043-S2,Mbita,Homa Bay,-0.43,34.21,0,Lake Victoria landing area,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE041-S3,Usenge,Siaya,-0.07,34.07,0,Lake Victoria landing area,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE023-S2,Kalokol,Turkana,3.55,35.87,0,Lake Turkana landing area,0.2,15,1,4.0,6.8,0.5,0,0,3.0,0
+KE003-S2,Malindi,Kilifi,-3.22,40.12,0,marine landings and mango,0.5,15,1,2.0,6.2,0.15,0,0,3.0,0
+KE002-S2,Shimoni,Kwale,-4.65,39.38,0,marine landings,0.5,15,1,2.0,6.2,0.15,0,0,3.0,0
+KE031-S2,Matanya,Laikipia,0.07,36.98,0,idle milk cooler: rehabilitation candidate,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0
+KE020-S3,Sagana CAIP,Kirinyaga,-0.67,37.21,0,county aggregation park under construction,0.5,15,1,2.0,5.5,0.15,0,0,3.0,0

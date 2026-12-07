@@ -46,6 +46,11 @@ def stakeholder_report(res) -> str:
         L.append("> **DEMO DATA.** Every figure below comes from synthetic inputs generated to exercise the "
                  "model. It says nothing about real sites. Replace the inputs listed in docs/data_requests.md "
                  "before using any result.\n")
+    else:
+        L.append("> **Evidence status.** Inputs combine sourced statistics with labelled priors where no Kenyan "
+                 "figure exists (see the config comments and the data confidence table at the end). Treat "
+                 "rankings and probabilities as screening results to be checked on the ground, and point "
+                 "values (NPV, IRR) as optimistic until operator data replace the priors.\n")
     L.append(f"Profile: **{prof.name}** (objective: {prof.objective}, discount rate {prof.discount_rate:.0%}, "
              f"horizon {prof.horizon_years} years, grant share {prof.grant_share_of_capex:.0%}). "
              f"Money in {cur} millions. Run {man['run_utc']}, tool version {man['version']}, "

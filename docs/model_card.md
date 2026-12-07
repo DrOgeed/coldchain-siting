@@ -22,25 +22,29 @@ development finance institutions, donors and health supply chain planners.
 | Whether a site still wins across scenarios | Travel times from the built-in estimator |
 | Screening reasons and "needs a buyer" flags | Soft-criteria ranks with placeholder weights |
 
-## Known limitations of v0.1
+## Known limitations of v0.2
 
-1. **Travel time** is a straight-line estimate with road factors. It under-states remote and rugged travel.
+1. **Supply is placed at one point per county** (the county headquarters) in the Kenya config. Within-county
+   distances are therefore ignored, which overstates how much produce a hub at the headquarters can reach. Results
+   for v0.2 rank counties and site types better than they price individual sites; IRRs above about 40 percent
+   should be read as a sign that a prior (adoption, capex of grid rooms) is optimistic, not as an expected return.
+2. **Travel time** is a straight-line estimate with road factors. It under-states remote and rugged travel.
    Replace with a friction surface or road router before use.
-2. **No inventory of existing cold rooms** exists for Kenya. The tool can only subtract what it is given. Missing
-   competitors make every site look better than it is.
-3. **Adoption, willingness to pay and distance decay** are the least known and most influential parameters
+3. **Only a partial inventory of existing cold rooms** exists (39 assets in v0.2, many national networks unplaced).
+   The tool can only subtract what it is given. Missing competitors make every site look better than it is.
+4. **Adoption, willingness to pay and distance decay** are the least known and most influential parameters
    (they dominate the Sobol indices in the demo). They need operator data or expert elicitation.
-4. **Reefer transport and last-mile logistics** enter only through capture and handling costs; there is no
+5. **Reefer transport and last-mile logistics** enter only through capture and handling costs; there is no
    explicit transport network or hub-and-spoke tier yet.
-5. **One technology per site per family.** Mixed rooms at one site, staged expansion and relocation of mobile
+6. **One technology per site per family.** Mixed rooms at one site, staged expansion and relocation of mobile
    units over seasons are not optimised; relocatable units are flagged only.
-6. **Optimiser optimism.** The optimiser places flows where they serve its objective. The behavioural evaluation
+7. **Optimiser optimism.** The optimiser places flows where they serve its objective. The behavioural evaluation
    corrects this and reports the gap; sites with large gaps need committed volumes.
-7. **Tax** is a flat rate on operating profit after straight-line depreciation and is excluded from break-even.
-8. **Climate change** scenarios (production shifts, heat load) are not yet in the model.
-9. **Political economy, land tenure and governance** are represented only through screening flags, the buyer
+8. **Tax** is a flat rate on operating profit after straight-line depreciation and is excluded from break-even.
+9. **Climate change** scenarios (production shifts, heat load) are not yet in the model.
+10. **Political economy, land tenure and governance** are represented only through screening flags, the buyer
    requirement and soft criteria.
-10. **Vaccine module** places technician centres and equipment by rule; it does not simulate distribution
+11. **Vaccine module** places technician centres and equipment by rule; it does not simulate distribution
     schedules or stock (use HERMES-type simulation for that).
 
 ## Validation status

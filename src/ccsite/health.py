@@ -66,7 +66,45 @@ def maintenance_mclp(cfg: CountryConfig, fac: pd.DataFrame, centres: pd.DataFram
     return chosen, covered
 
 
+def aggregate_gaps(cfg: CountryConfig, fac: pd.DataFrame) -> pd.DataFrame:
+    """Aggregate mode: one row per area with facility counts and a functional-equipment share.
+
+    Expected facilities needing equipment = facilities_n x (1 - functional_share); births at those
+    facilities are assumed proportional. The technology rule uses the area's typical power hours.
+    """
+    h = cfg.health
+    out = fac.copy()
+    out["facilities_needing_cce"] = out["facilities_n"] * (1 - out["functional_share"])
+    out["births_at_gap_facilities"] = out["annual_births"] * (1 - out["functional_share"])
+    out["recommended_technology"] = np.where(out["power_hours_per_day"] >= h.ilr_min_power_hours, "ILR", "SDD")
+    unit = np.where(out["recommended_technology"] == "ILR", h.ilr_cost_usd, h.sdd_cost_usd)
+    out["equipment_cost_usd"] = out["facilities_needing_cce"] * unit
+    out["priority_weight"] = out["births_at_gap_facilities"] * (1 + h.zero_dose_weight * out["zero_dose_share"])
+    out["priority_rank"] = out["priority_weight"].rank(ascending=False, method="first")
+    return out.sort_values("priority_rank")
+
+
 def run_health(cfg: CountryConfig, fac: pd.DataFrame, centres: pd.DataFrame | None) -> HealthResult:
+    if "facilities_n" in fac.columns:
+        gaps = aggregate_gaps(cfg, fac)
+        if centres is not None and len(centres):
+            chosen, covered = maintenance_mclp(cfg, fac.reset_index(drop=True), centres.reset_index(drop=True))
+            sc = centres.iloc[chosen].copy()
+            cov = float(fac["annual_births"].to_numpy()[covered].sum() / fac["annual_births"].sum())
+            gaps = gaps.merge(pd.DataFrame({"facility_id": fac["facility_id"].to_numpy(),
+                                            "within_service_reach": covered}), on="facility_id")
+        else:
+            sc, cov = pd.DataFrame(), np.nan
+        summ = gaps.groupby("county").agg(
+            facilities=("facilities_n", "sum"),
+            facilities_needing_cce=("facilities_needing_cce", "sum"),
+            births_at_gap_facilities=("births_at_gap_facilities", "sum"),
+            sdd_needed=("facilities_needing_cce", lambda s: float(s[gaps.loc[s.index, "recommended_technology"] == "SDD"].sum())),
+            ilr_needed=("facilities_needing_cce", lambda s: float(s[gaps.loc[s.index, "recommended_technology"] == "ILR"].sum())),
+            equipment_cost_usd=("equipment_cost_usd", "sum"),
+            zero_dose_share=("zero_dose_share", "mean"),
+        ).reset_index().sort_values("births_at_gap_facilities", ascending=False)
+        return HealthResult(gaps, summ, sc, cov)
     gaps = facility_gaps(cfg, fac)
     if centres is not None and len(centres):
         chosen, covered = maintenance_mclp(cfg, fac.reset_index(drop=True), centres.reset_index(drop=True))

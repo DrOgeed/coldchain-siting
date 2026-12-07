@@ -62,6 +62,17 @@ SCHEMAS: Dict[str, Dict[str, str]] = {
         "power_hours_per_day": "float",
         "zero_dose_share": "float",
     },
+    "facilities_aggregate": {
+        "facility_id": "str",
+        "county": "str",
+        "lon": "float",
+        "lat": "float",
+        "annual_births": "float",
+        "facilities_n": "float",
+        "functional_share": "float",
+        "power_hours_per_day": "float",
+        "zero_dose_share": "float",
+    },
     "service_centres": {
         "centre_id": "str",
         "county": "str",
@@ -74,6 +85,7 @@ RANGES = {
     "paved_share": (0, 1),
     "security_index": (0, 1),
     "zero_dose_share": (0, 1),
+    "functional_share": (0, 1),
     "outage_hours_per_day": (0, 24),
     "power_hours_per_day": (0, 24),
     "lat": (-35, 38),
@@ -148,7 +160,10 @@ def load_inputs(cfg: CountryConfig, base: Path) -> Inputs:
                 raise InputError(f"{key}: file not found at {p}")
             return None
         df = pd.read_csv(p)
-        if key in SCHEMAS:
+        if key == "facilities" and "facilities_n" in df.columns:
+            # aggregate mode: one row per area with facility counts and shares
+            df = _validate(df, SCHEMAS["facilities_aggregate"], key)
+        elif key in SCHEMAS:
             df = _validate(df, SCHEMAS[key], key)
         return df
 

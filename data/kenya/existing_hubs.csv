@@ -1,0 +1,40 @@
+hub_id,county,lon,lat,capacity_t,commodities,p_operational,operator,status,confidence,source_url,operational
+KE-H01,Kiambu,36.9,-1.155,10800.0,meat,1.0,ARCH Cold Chain Solutions,operational,M,https://www.gcca.org/magazine-article/robust-momentum-in-east-africa/,1
+KE-H02,Mombasa,39.66,-4.04,4800.0,meat,0.0,ARCH Cold Chain Solutions,under_construction,M,https://www.gcca.org/magazine-article/robust-momentum-in-east-africa/,0
+KE-H03,Kiambu,36.64,-1.2,480.0,imported_fruit,1.0,Fruitbox Ltd,operational,M,https://www.freshplaza.com/africa/article/9578542/south-african-exporters-open-new-cold-storage-facility-in-kenya/,1
+KE-H04,Nairobi,36.927,-1.319,500.0,avocado,1.0,Swissport,operational,M,https://www.freshplaza.com/africa/article/9841203/kenya-ramps-up-cold-chain-investment-as-post-harvest-food-losses-reach-us-578-million/,1
+KE-H05,Kajiado,36.96,-1.474,5.0,avocado;mango;tomato,0.9,SokoFresh,operational,L,https://www.africanews.com/amp/2026/06/16/in-kenya-cold-chain-breakthrough-helps-farmers-save-more-earn-more/,1
+KE-H06,Murang'a,37.153,-0.721,5.0,avocado;mango;tomato,0.9,SokoFresh,operational,L,https://tea.carbontrust.com/transformations/people/reducing-post-harvest-losses-for-smallholder-farmers-through-accessible-cold-storage,1
+KE-H07,Makueni,37.633,-1.783,5.0,avocado;mango;tomato,0.9,SokoFresh,operational,L,https://tea.carbontrust.com/transformations/people/reducing-post-harvest-losses-for-smallholder-farmers-through-accessible-cold-storage,1
+KE-H08,Kitui,38.011,-1.367,5.0,avocado;mango;tomato,0.9,SokoFresh,operational,L,https://pfan.net/?p=4593,1
+KE-H09,Embu,37.46,-0.539,5.0,avocado;mango;tomato,0.9,SokoFresh,operational,L,https://pfan.net/?p=4593,1
+KE-H10,Kilifi,39.85,-3.631,5.0,avocado;mango;tomato,0.9,SokoFresh,operational,L,https://sokofresh.co.ke/?p=33806,1
+KE-H11,Narok,35.871,-1.088,5.0,avocado;mango;tomato,0.9,SokoFresh,operational,L,https://sokofresh.co.ke/?p=33806,1
+KE-H12,Uasin Gishu,35.27,0.514,5.0,avocado;mango;tomato,0.9,SokoFresh,operational,L,https://sokofresh.co.ke/?p=33806,1
+KE-H13,Kiambu,36.7,-1.25,5.0,avocado;mango;tomato,0.0,SokoFresh,under_construction,L,https://www.businessdailyafrica.com/bd/corporate/enterprise/how-agripreneur-built-firm-to-serve-100-million-farmers-5563796,0
+KE-H14,West Pokot,35.112,1.239,1.3,milk,1.0,Savanna Circuit Technologies,operational,M,https://solve.mit.edu/solutions/7582,1
+KE-H15,Homa Bay,34.457,-0.527,40.0,fish,1.0,Kuza Coolers,operational,M,https://energysavingtrust.org.uk/kenya-cold-chain-accelerator-fund/,1
+KE-H16,Turkana,35.87,3.55,19.0,fish,1.0,Keep IT Cool,operational,M,https://energysavingtrust.org.uk/kenya-cold-chain-accelerator-fund/,1
+KE-H17,Kiambu,36.63,-0.95,5.0,tomato,1.0,Lari Cooperative / ACTS,operational,M,https://acts-net.org/?p=4031,1
+KE-H18,Nairobi,36.846,-1.284,2.5,meat,1.0,Tree_Sea.mals (Baridi),operational,L,https://www.clasp.ngo/?p=11643,1
+KE-H19,Kiambu,36.778,-1.058,10.3,milk,1.0,Githunguri Dairy,operational,M,https://dairybusinessmea.com/2026/03/07/githunguri-dairy-farmers-receive-10000l-milk-storage-cooler/,1
+KE-H20,Meru,37.24,0.09,500.0,potato,0.3,MSEA,unknown,M,https://the-star.co.ke/counties/eastern/2024-01-31-make-maximum-use-of-sh100m-potato-cold-storage-farmers-urged,0
+KE-H21,Nyandarua,36.38,-0.27,500.0,potato,0.1,MSEA,idle,M,https://www.kenyanews.go.ke/nyandaruas-new-cold-storage-facility-ready-for-use/,0
+KE-H22,Kisii,34.83,-0.72,0.0,banana,0.3,MSEA / Kisii County,unknown,M,https://www.foodbusinessmea.com/new-cold-storage-facility-brings-relief-to-kisii-farmers-in-kenya/,0
+KE-H23,Meru,37.656,0.046,32.0,milk,0.45,LVCSP milk coolers,unknown,M,https://www.kenyans.co.ke/news/127112-govt-deploys-ksh14bn-milk-coolers-amid-kenyas-milk-supply-shortage,0
+KE-H24,Kericho,35.286,-0.369,19.6,milk,0.45,LVCSP milk coolers,unknown,M,https://www.kenyanews.go.ke/government-launches-sh70-million-milk-coolers-in-kericho/,0
+KE-H25,Bomet,35.342,-0.781,19.1,milk,0.45,LVCSP milk coolers,unknown,M,https://www.the-star.co.ke/news/2025-07-24-state-rolls-out-sh145bn-milk-coolers-project-to-boost-dairy-sector,0
+KE-H26,Nyeri,36.948,-0.42,17.0,milk,0.45,LVCSP milk coolers,unknown,M,https://www.the-star.co.ke/news/2025-07-24-state-rolls-out-sh145bn-milk-coolers-project-to-boost-dairy-sector,0
+KE-H27,Elgeyo-Marakwet,35.508,0.67,14.9,milk,0.45,LVCSP milk coolers,unknown,M,https://www.the-star.co.ke/news/2025-07-24-state-rolls-out-sh145bn-milk-coolers-project-to-boost-dairy-sector,0
+KE-H28,Baringo,35.743,0.492,12.8,milk,0.45,LVCSP milk coolers,unknown,M,https://www.the-star.co.ke/news/2025-07-24-state-rolls-out-sh145bn-milk-coolers-project-to-boost-dairy-sector,0
+KE-H29,Bungoma,34.561,0.564,6.4,milk,0.45,LVCSP milk coolers,unknown,M,https://www.the-star.co.ke/news/2025-07-24-state-rolls-out-sh145bn-milk-coolers-project-to-boost-dairy-sector,0
+KE-H30,Busia,34.112,0.461,2.1,milk,0.45,LVCSP milk coolers,unknown,M,https://www.the-star.co.ke/news/2025-07-24-state-rolls-out-sh145bn-milk-coolers-project-to-boost-dairy-sector,0
+KE-H31,Kirinyaga,37.28,-0.499,72.0,milk,0.8,Kirinyaga County,operational,M,https://www.kbc.co.ke/boost-for-dairy-farmers-as-waiguru-expands-milk-cooling-facilities-to-the-grassroots/,1
+KE-H32,Nakuru,36.08,-0.303,39.7,milk,0.45,Nakuru County,unknown,M,https://www.kenyanews.go.ke/nakuru-starts-distributing-milk-coolers-to-dairy-farmers/,0
+KE-H33,Siaya,34.42,-0.08,15.0,fish,0.5,State Dept Fisheries / Vemric,unknown,M,https://www.hubzmedia.africa/?p=21394,1
+KE-H34,Migori,34.13,-0.85,15.0,fish,0.0,State Dept Fisheries,idle,M,https://standardmedia.co.ke/testbed/sports/amp/nyanza/2001492371/sh140m-fish-plant-lies-idle-for-2-years-over-lack-of-power,0
+KE-H35,Homa Bay,34.457,-0.527,5.0,fish,0.8,Beach Management Unit,operational,L,https://www.kbc.co.ke/fish-traders-in-homa-bay-welcome-cold-storage-facility-seek-improved-infrastructure/,1
+KE-H36,Turkana,36.05,3.75,1.0,fish,0.7,Adili Solar Hubs,operational,M,https://efficiencyforaccess.org/wp-content/uploads/Enhancing-Kenyan-Fisheries.pdf,1
+KE-H37,Homa Bay,34.457,-0.527,3.0,fish,0.0,IFAD ABDP landing sites,stalled,H,https://www.ifad.org/documents/48415603/51263423/KEN_2000001132_SUPERVISION_REPORT_OCT_2026_0014-1209613700-13711.pdf,0
+KE-H38,Kirinyaga,37.21,-0.67,0.0,avocado;tomato,0.0,Kirinyaga CAIP,under_construction,M,https://www.kenyanews.go.ke/kirinyaga-aggregation-park-nears-completion-boosting-agro-industrial-growth/,0
+KE-H39,Laikipia,36.98,0.07,5.2,milk,0.0,National government,idle,M,https://www.the-star.co.ke/news/2020-02-06-brokers-exploit-laikipia-milk-farmers-four-years-after-idle-cooler-was-launched,0

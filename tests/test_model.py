@@ -179,3 +179,31 @@ def test_end_to_end_tiny(tiny, tmp_path):
     text = (out / "report.md").read_text()
     assert "DEMO DATA" in text
     assert "mc_sites" in res.outputs and res.manifest["demo_data"] is True
+
+
+def test_operating_probability_scales_existing_capacity(tiny):
+    cfg = load_config(tiny)
+    base = build_demand(cfg, load_inputs(cfg, tiny.parent)).residual.sum()
+    out = []
+    for p in (0.0, 0.5, 1.0):
+        pd.DataFrame([{"hub_id": "H", "county": "A", "lon": 37.01, "lat": 0.01, "capacity_t": 5,
+                       "operational": 1, "commodities": "all", "p_operational": p}]).to_csv(
+            tiny.parent / "hubs.csv", index=False)
+        out.append(build_demand(cfg, load_inputs(cfg, tiny.parent)).residual.sum())
+    assert out[0] == pytest.approx(base)
+    assert out[0] > out[1] > out[2]
+
+
+def test_vaccine_aggregate_mode(tiny):
+    from ccsite.health import run_health
+    cfg = load_config(tiny)
+    fac = pd.DataFrame([
+        {"facility_id": "A", "county": "A", "lon": 37.0, "lat": 0.0, "annual_births": 10000, "facilities_n": 100,
+         "functional_share": 0.7, "power_hours_per_day": 20, "zero_dose_share": 0.02},
+        {"facility_id": "B", "county": "B", "lon": 37.5, "lat": 0.5, "annual_births": 5000, "facilities_n": 50,
+         "functional_share": 0.7, "power_hours_per_day": 4, "zero_dose_share": 0.30},
+    ])
+    res = run_health(cfg, fac, None)
+    s = res.county_summary.set_index("county")
+    assert s.loc["A", "facilities_needing_cce"] == pytest.approx(30)
+    assert s.loc["B", "sdd_needed"] == pytest.approx(15) and s.loc["A", "ilr_needed"] == pytest.approx(30)

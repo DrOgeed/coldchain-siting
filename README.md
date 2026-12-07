@@ -5,9 +5,12 @@ start-ups, development finance institutions and governments in sub-Saharan Afric
 47 counties and covers agricultural perishables (vegetables, fruit, potatoes, dairy, fish, meat) plus the
 vaccine cold chain.
 
-> **Status: v0.1, demo data only.** The model engine, tests and app work end to end. The input data shipped in
-> `data/demo/` is synthetic. Results from it illustrate the method and say nothing about real sites. See
-> [docs/data_requests.md](docs/data_requests.md) for the data that replaces it.
+> **Status: v0.2.** `config/kenya.yaml` runs on sourced Kenyan data: county production of potatoes, milk, meat,
+> avocado and fish from government and donor statistics, 39 existing cold assets with operating status, current
+> energy, finance and tariff figures, and county vaccine data for all 47 counties. Where no Kenyan figure exists
+> the config uses a labelled prior. See [data/kenya/README.md](data/kenya/README.md) for every source and gap, and
+> [docs/research/kenya_data_review_2026-12.md](docs/research/kenya_data_review_2026-12.md) for the evidence review.
+> `config/kenya_demo.yaml` keeps the synthetic demo for testing.
 
 ## Why another tool
 
@@ -71,11 +74,13 @@ cd coldchain-siting
 pip install -e ".[app,dev]"
 
 python scripts/make_demo_data.py          # regenerate the synthetic demo inputs
-pytest                                    # 17 tests, a few seconds
+pytest                                    # 20 tests, a few seconds
 
-ccsite profiles --config config/kenya_demo.yaml
-ccsite run --config config/kenya_demo.yaml --profile government --mc 200 --out outputs/government
-ccsite run --config config/kenya_demo.yaml --profile investor --mc 300 --sobol 64 --reopt 10 --pareto 5 --out outputs/investor
+python scripts/build_kenya_inputs.py     # rebuild Kenya inputs from data/kenya/raw/
+
+ccsite profiles --config config/kenya.yaml
+ccsite run --config config/kenya.yaml --profile government --mc 200 --out outputs/government
+ccsite run --config config/kenya.yaml --profile investor --mc 300 --sobol 64 --reopt 10 --pareto 5 --out outputs/investor
 
 streamlit run app/streamlit_app.py        # interactive view
 ```
@@ -84,7 +89,7 @@ Each run writes CSV tables, `report.md` and `run_manifest.json` to the output fo
 
 ## Adding a country or real data
 
-All country-specific values sit in one YAML file (`config/kenya_demo.yaml` is the template) and a set of CSV
+All country-specific values sit in one YAML file (`config/kenya.yaml` is the template) and a set of CSV
 tables with fixed columns (`src/ccsite/data.py` lists them). A new country needs a YAML file and those tables;
 no engine code changes. Replace `travel_minutes` with a friction-surface or road-network matrix for decisions.
 
@@ -93,6 +98,7 @@ no engine code changes. Replace `travel_minutes` with a friction-surface or road
 ```
 config/            country configuration (parameters, profiles, data paths)
 data/reference/    real reference data (county list and headquarters)
+data/kenya/         sourced Kenya inputs, raw tables and build notes
 data/demo/         synthetic demo inputs
 scripts/           demo data generator
 src/ccsite/        model engine

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ccsite"
-version = "0.1.0"
+version = "0.2.0"
 description = "Open decision-support tool for siting and sizing cold chain hubs in sub-Saharan Africa, starting with Kenya."
 readme = "README.md"
 requires-python = ">=3.10"

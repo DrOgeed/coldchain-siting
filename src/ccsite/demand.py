@@ -61,7 +61,12 @@ def existing_absorption(cfg: CountryConfig, inputs: Inputs, potential: np.ndarra
     way a siting tool recommends building next to an empty competitor.
     """
     hubs = inputs.existing_hubs
-    hubs = hubs[hubs["operational"] == 1] if len(hubs) else hubs
+    if len(hubs):
+        # p_operational (0 to 1) lets public assets with unknown status count in proportion to the
+        # probability that they actually run; otherwise the binary operational flag is used.
+        p_op = hubs["p_operational"].astype(float) if "p_operational" in hubs else hubs["operational"].astype(float)
+        hubs = hubs.assign(p_op=p_op.clip(0, 1))
+        hubs = hubs[hubs["p_op"] > 0]
     if len(hubs) == 0:
         return np.zeros_like(potential)
     comms = list(cfg.commodities)
@@ -71,7 +76,8 @@ def existing_absorption(cfg: CountryConfig, inputs: Inputs, potential: np.ndarra
                           np.full(len(hubs), 0.7), sp)
     beta = sp.huff_beta_per_min * beta_multiplier
     ref_cap = float(np.median([t.capacity_t for t in cfg.technologies.values()]))
-    attract = (hubs["capacity_t"].to_numpy() / ref_cap)[None, :, None] * np.exp(-beta * t_ih)
+    eff_cap = hubs["capacity_t"].to_numpy() * hubs["p_op"].to_numpy()
+    attract = (eff_cap / ref_cap)[None, :, None] * np.exp(-beta * t_ih)
     attract = np.where(t_ih <= sp.catchment_minutes, attract, 0.0)
     # which commodities each hub accepts
     serves = np.zeros((len(hubs), len(comms)))
@@ -81,7 +87,7 @@ def existing_absorption(cfg: CountryConfig, inputs: Inputs, potential: np.ndarra
             serves[h, c] = 1.0 if name in allowed else 0.0
     absorbed = np.zeros_like(potential)
     hold = np.array([cfg.commodities[c].holding_days for c in comms])
-    cap_throughput = hubs["capacity_t"].to_numpy() * 0.9 * DAYS_PER_MONTH  # tonne-days per month
+    cap_throughput = eff_cap * 0.9 * DAYS_PER_MONTH  # expected tonne-days per month
     for t in range(MONTHS):
         # share[i, h, c]
         a = attract[:, :, t][:, :, None] * serves[None, :, :]
