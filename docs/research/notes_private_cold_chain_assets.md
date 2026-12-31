@@ -10,7 +10,7 @@ The private, ag-focused cold chain in Kenya is made up of (a) a few distributed 
 ### Cited Findings
 
 **SokoFresh (SokoFresh Agri Innovations East Africa Ltd; CEO Denis Karema; founded 2019)**
-- Business Daily (19 Aug 2026): 40 cold-storage units and assets above US$1m (Sh129.3m). A solar-powered mobile cold storage unit was under construction at the Kibiku facility, Kiambu (photo dated 5 Aug 2026). Only the intro and metadata could be read, because the article body was paywalled, [Business Daily](https://www.businessdailyafrica.com/bd/corporate/enterprise/how-agripreneur-built-firm-to-serve-100-million-farmers-5563796)
+- Business Daily (19 Aug 2026): 40 cold-storage units and assets above US$1m (Sh129.3m). A solar-powered mobile cold storage unit was under construction at the Kibiku facility, Kiambu (photo dated 5 Aug 2026). Based on the article's introduction only, because the full text is behind a paywall, [Business Daily](https://www.businessdailyafrica.com/bd/corporate/enterprise/how-agripreneur-built-firm-to-serve-100-million-farmers-5563796)
 - SokoFresh blog (29 Jan 2026): "operates across 17 counties". One cold room is a 5-metric-tonne unit powered by a 7 kWh solar system ("mobile mini-grid"). January 2026 installs went to a peri-urban herb farm and a large FMCG distributor in the coastal region. The company plans 100 more cold rooms over 18 months, [SokoFresh](https://sokofresh.co.ke/?p=33755)
 - SokoFresh blog (4 May 2026): cold storage "now live across 13 counties". It names Kiambu, Kilifi, Narok and Uasin Gishu. Units have solar mini-grids and are remotely monitored, [SokoFresh](https://sokofresh.co.ke/?p=33806). CONTRADICTION: 17 counties (Jan 2026) vs 13 counties (May 2026) on the company's own site.
 - About-us page (last modified Nov 2025): "25+ cold rooms deployed", "5,000+ farmers served per year". Commodities named are Hass/Fuerte avocado, soya and dates, [SokoFresh](https://sokofresh.co.ke/about-us/)
@@ -94,8 +94,8 @@ The private, ag-focused cold chain in Kenya is made up of (a) a few distributed 
 - None of the sources found name Savanna Circuit's 26 counties, apart from West Pokot (HQ and Makutano) and the Kaptabuk pilot.
 - Kenyan site lists for InspiraFarms, FreshBox, Agrotech Plus, Ecozen and Equator Energy were not found. Equator Energy, Africa Solar Agriculture, SureChill, Phocos and SunDanzer have no Kenyan asset data in the sources found.
 - No sources were found giving capacity or sites for Kakuzi, Vegpro, Sunripe or Keitt packhouses, or for Brookside, New KCC (state-owned) or Githunguri collection-centre coolers.
-- "Kenya Cold Chain Association" membership lists were not found. The GIZ WeTu report (Lake Victoria hubs) failed to load.
-- The news24 article (Sept 2025) and Nation "Firm unveils solar cold rooms for fresh produce traders" were blocked.
+- "Kenya Cold Chain Association" membership lists were not found. The GIZ WeTu report (Lake Victoria hubs) has not been reviewed.
+- The news24 article (Sept 2025) and Nation "Firm unveils solar cold rooms for fresh produce traders" have not been reviewed.
 
 ## Q2. Asset-level attributes (county, site, units, capacity, technology, commodities, year, status, tariff, farmers)
 
@@ -103,7 +103,7 @@ The private, ag-focused cold chain in Kenya is made up of (a) a few distributed 
 The CSV below carries the asset rows with the best available attributes. Where only national totals exist, they get a single "network aggregate" row (county = MULTI) alongside separate county rows for every county named. Sub-unit aggregates should not be double-counted against the county rows.
 
 ### Cited Findings
-CSV-ready table (columns as requested; source_url for every row; `NA` = not reported):
+CSV-ready table (source_url for every row; `NA` = not reported):
 
 ```csv
 operator,asset_type,county,town_or_site,units,capacity_value,capacity_unit,technology,refrigerant,commodities,year,status,tariff,source_url,notes

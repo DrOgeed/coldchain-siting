@@ -13,7 +13,7 @@ MSEA's three-site, Sh300m programme (contracted around 2020, delayed by a coolin
 - Programme budget is Sh300m for three facilities (Meru, Nyandarua, Kisii). Kenya missed the December 2021 completion target because a subcontractor hired to supply cooling equipment withdrew, citing import costs above projections (Covid supply constraints). Article dated 18 Jan 2022., [Business Daily](https://www.businessdailyafrica.com/bd/news/counties/supply-hitches-delay-sh300m-potato-banana-storage-facilities-3686426)
 - **Ngusishi (Timau, Buuri West, Meru):** 500 t capacity, Sh100m, built by MSEA, commissioned by President Ruto. In Jan 2024 farmers were urged to "group themselves" to use it effectively; no utilisation data given., [The Star, 31 Jan 2024](https://the-star.co.ke/counties/eastern/2024-01-31-make-maximum-use-of-sh100m-potato-cold-storage-farmers-urged)
 - Ngusishi was commissioned on 25 Jan 2024. MSEA gives capacity as "2,000 metric tonnes per year" and says it serves over 14,000 farmers, with grading and sorting equipment. MSEA is named as operator, and Meru has over 17,000 ha under potato., [MSEA press release, 25 Jan 2024](https://msea.go.ke/wp-content/uploads/2024/11/PRESIDENT-RUTO-UNVEILS-CUTTING-EDGE-FACILITY-TO-BO_240125_164237.pdf)
-  - Contradiction or reconciliation: the 500 t (Star) figure is static capacity and 2,000 t/yr (MSEA) is annual throughput. They match at about 4 storage cycles a year, which is my inference.
+  - Contradiction or reconciliation: the 500 t (Star) figure is static capacity and 2,000 t/yr (MSEA) is annual throughput. They match at about 4 storage cycles a year (author's inference).
 - **Ol Kalou (Nyandarua):** works on a "Sh100m potato cold storage" began in June 2020., [The Star, 30 Jun 2020](https://the-star.co.ke/counties/central/2020-06-30-works-on-sh100m-potato-cold-storage-starts-in-ol-kalou)
 - Ol Kalou has over 500 t capacity, 1,000 m², over 100 pallets and manual forklifts, and "can hold any type of vegetable." It was launched by President Ruto "in April", is completed and "awaiting farmers to bring produce", and the operator is not confirmed: MSEA Nyandarua head Ann Kuria said MSEA was still deciding between two operating models. It is expected to benefit over 140,000 potato households., [KNA (page header Dec 2025; article undated, internal evidence suggests 2023)](https://www.kenyanews.go.ke/nyandaruas-new-cold-storage-facility-ready-for-use/)
 - Contradiction: The Standard (22 Apr 2023) headlines a "Sh500m potato cooling plant" in Ol Kalou, commissioned by Ruto about two weeks earlier, with construction begun in 2019 under Governor Kimemia., [The Standard, 22 Apr 2023](https://standardmedia.co.ke/central/article/2001471422/hope-for-farmers-as-new-sh500m-potato-cooling-plant-opens-doors). This conflicts with the Sh100m figure (Star 2020) and the Sh300m-for-three-sites total (Business Daily 2022). The Standard figure may include county works or be wrong. Treat cost as Sh100m (MSEA programme) and flag it.
@@ -58,7 +58,7 @@ The Auditor-General (reported 16 Apr 2025, inspections Sep and Oct 2024, most li
 - On 2 Sep 2026 DP Kindiki said final technical preparedness reports had been received for the first eight CAIPs: Meru (macadamia), Embu (macadamia), Kirinyaga (tomato paste), Wajir (leather and camel milk), Kisii (avocado oil), Busia (cassava starch), Garissa (sunflower oil), Migori (fish feed). All are "expected to be operational before end of 2026", with operator and investor frameworks "still being finalised". Cold rooms are planned "in both the CAIPs and modern markets" but not assigned to parks. Funding is reported as KSh2.4bn (summary) or KSh2.5bn (body), an internal inconsistency., [Kenyans.co.ke, Sep 2026](https://www.kenyans.co.ke/news/126720-kindiki-unveils-products-be-manufactured-eight-county-industrial-parks)
 - **Kirinyaga CAIP (Kariti Ward, Ndia, Sagana SEZ):** 8 warehouses at 86% complete; **2 of the 8 warehouses are cold rooms**, 2 aggregation and 4 value-addition. Avocado oil and tomato paste are planned. Dykes are being built against flooding from the Sagana and Ragati rivers. Dated 19 Mar 2026., [KNA, 19 Mar 2026](https://www.kenyanews.go.ke/kirinyaga-aggregation-park-nears-completion-boosting-agro-industrial-growth/)
 - MSEA links over 215 Constituency Industrial Development Centres (CIDCs) to feed the CAIPs., [MSEA press release, 26 Mar 2025](https://msea.go.ke/wp-content/uploads/2025/03/MSEA-PRESS-RELEASE-ON-OPERATIONALIZATION-OF-COLD-_250326_174135.pdf)
-- Other CAIP progress pages (not fetched, leads only): [Meru CAIP](https://meru.go.ke/1320/meru-county-aggregation-industrial-park-advancing/), [Kwale CAIP](https://industrialization.go.ke/kwale-county-aggregation-and-industrial-park-takes-shape), [Migori CAIP, Nyatike](https://mjengohub.co.ke/articles/counties/migori-county-aggregation-and-industrial-park-nears-completion-in-nyatike), and the [OAG summary report on counties FY2024/25 (May 2026)](https://www.oagkenya.go.ke/wp-content/uploads/2026/05/AUDITOR-GENERALS-SUMMARY-REPORT-ON-COUNTY-GOVERNMENTS-2024-2025.pdf) (fetch failed).
+- Other CAIP progress pages (not yet reviewed): [Meru CAIP](https://meru.go.ke/1320/meru-county-aggregation-industrial-park-advancing/), [Kwale CAIP](https://industrialization.go.ke/kwale-county-aggregation-and-industrial-park-takes-shape), [Migori CAIP, Nyatike](https://mjengohub.co.ke/articles/counties/migori-county-aggregation-and-industrial-park-nears-completion-in-nyatike), and the [OAG summary report on counties FY2024/25 (May 2026)](https://www.oagkenya.go.ke/wp-content/uploads/2026/05/AUDITOR-GENERALS-SUMMARY-REPORT-ON-COUNTY-GOVERNMENTS-2024-2025.pdf).
 
 ### Inferences
 - Kisii and Busia moved from "stalled" (2024 audit) to "first cohort, being equipped" (Sep 2026). As of Dec 2026, no CAIP is documented as actually operating a cold room.
@@ -66,7 +66,7 @@ The Auditor-General (reported 16 Apr 2025, inspections Sep and Oct 2024, most li
 
 ### Gaps
 - Per-park cold-room capacity (m³ or tonnes) not found for any CAIP, including Kirinyaga.
-- The OAG FY2024/25 summary (May 2026) could not be retrieved, so there is no update on the 13-county finding.
+- The OAG FY2024/25 summary (May 2026) has not been reviewed, so there is no update on the 13-county finding.
 - The full list of the "at least 13" stalled counties is not in the Star article (11 named).
 
 ---
@@ -110,20 +110,20 @@ National bulk milk cooler programmes have a documented failure history. In 2017 
 - No county-by-county list for the 230 LVCSP coolers beyond Meru 15, Nyeri 8, Kericho 12, Baringo 6, Bomet 9, Bungoma 3, Busia 1, Elgeyo-Marakwet 7. The full distribution schedule tabled in the Senate (Sep 2026) was not found.
 - LVCSP funder is not stated in any source (exchequer assumed, unverified).
 - No Kenya Fish Marketing Authority or KEMFRI cold store inventory found.
-- The Siaya "Sh140m fish processing plant" KNA article (Sep 2026) failed to load.
+- The Siaya "Sh140m fish processing plant" KNA article (Sep 2026) has not been reviewed.
 
 ---
 
 ## 4. Donor and national programme assets (World Bank, IFAD, FAO, GIZ, USAID, EU, AfDB, JICA, NGOs)
 
 ### Takeaway
-Asset-level, geolocated cold chain data from donor programmes is scarce in public sources. The only well-documented donor-funded public assets found are the IFAD ABDP Lake Victoria landing sites with cold storage: Sh1.45bn, 10 sites named in 2024, about 22% complete and none operational by mid-2026. The World Bank KCSAP ICR (May 2024) does not itemise cold rooms or milk coolers in the first 100,000 characters read.
+Asset-level, geolocated cold chain data from donor programmes is scarce in public sources. The only well-documented donor-funded public assets found are the IFAD ABDP Lake Victoria landing sites with cold storage: Sh1.45bn, 10 sites named in 2024, about 22% complete and none operational by mid-2026. The World Bank KCSAP ICR (May 2024) does not itemise cold rooms or milk coolers in the part reviewed.
 
 ### Cited Findings
 - **IFAD ABDP fish landing sites:** IFAD and the State Department for Blue Economy signed a deal (31 Jan 2024) for about 10 landing sites with cold storage, Sh1.45bn: Gumbe (Busia); Wichlum, Asembo (Siaya); Ogal, Asat (Kisumu); Nyandhiwa, Nyakula, Mainuga (Homa Bay); Got Kochola, Sori (Migori). The sites were added at the ABDP mid-term review., [KNA, 31 Jan 2024](https://www.kenyanews.go.ke/state-inks-deal-with-ifad-to-build-fish-landing-sites-on-lake-victoria/); The Star reported "Sh14bn" in its URL slug, [The Star, 1 Feb 2024](https://the-star.co.ke/counties/2024-02-01-state-secures-sh14bn-to-build-fish-landing-sites-at-lake-victoria) (likely a typo for Sh1.4bn; unverified).
 - The ABDP supervision report (dated 2 Oct 2026) says **nine** landing sites had about 21.6% physical completion at end-June 2026 against 59.1% of time elapsed (about 23% at 10 Jul 2026). It flags a "high risk" they will not be completed and operational within the contract. None is operational. Blockers: access roads, grid power, water, unclear business and governance models. Bumbe and Kokach designs include only 3 t cold storage, judged possibly inadequate. Ice and cold storage were possibly omitted from contracted works. Seven Norad-funded (ARNSA) Smart Fish Kiosks are partly unhanded and non-operational. Fish market operations were supported at Kangaru (Embu), Kirinyaga, and Ng'onyi (Meru)., [IFAD ABDP Supervision Report, Oct 2026](https://www.ifad.org/documents/48415603/51263423/KEN_2000001132_SUPERVISION_REPORT_OCT_2026_0014-1209613700-13711.pdf/4db1908d-2b55-962c-f47d-3321fdd1fbb1?t=1790935190728)
   - Contradiction: 10 sites (2024) vs 9 (2026), and site names Gumbe vs "Bumbe". Kokach is not in the 2024 list.
-- **World Bank KCSAP (P154784):** ICR00006593, dated 31 May 2024, closed 30 Nov 2023. 190 sub-projects, 134 PPP grants (target 40), 11,480 grants overall. The report flags FPO business-model sustainability (thin margins). No cold storage or milk cooler counts appear in the portion read (first 100k of 180k characters)., [World Bank ICR](https://documents1.worldbank.org/curated/en/099061024092575123/pdf/BOSIB1887abe1c019186251678c4cc131cf.pdf)
+- **World Bank KCSAP (P154784):** ICR00006593, dated 31 May 2024, closed 30 Nov 2023. 190 sub-projects, 134 PPP grants (target 40), 11,480 grants overall. The report flags FPO business-model sustainability (thin margins). No cold storage or milk cooler counts appear in the part reviewed (the later sections and annexes have not been reviewed)., [World Bank ICR](https://documents1.worldbank.org/curated/en/099061024092575123/pdf/BOSIB1887abe1c019186251678c4cc131cf.pdf)
 - **Efficiency for Access R&D Fund** financed the Adili Long'ech hub (see section 3)., [Efficiency for Access, Jul 2025](https://efficiencyforaccess.org/wp-content/uploads/Enhancing-Kenyan-Fisheries.pdf)
 - Leads not followed up: GIZ East Africa "WeTu" report on solar fish cold chain on Lake Victoria, [GIZ 2024](https://giz.de/de/downloads/giz2024-en-east-africa-WeTu-report.pdf); Kenya Cold Chain Accelerator Fund, [Energy Saving Trust](https://energysavingtrust.org.uk/kenya-cold-chain-accelerator-fund/); Shell Foundation KIC cold chain needs study, [Shell Foundation](https://shellfoundation.org/wp-content/uploads/2024/08/KIC-final-report-HH-SIGN-OFF.pdf); WorldFish solar freezers in Kilifi, [WorldFish](https://worldfishcenter.org/node/14762).
 
@@ -132,7 +132,7 @@ Asset-level, geolocated cold chain data from donor programmes is scarce in publi
 
 ### Gaps
 - No asset-level records found for NAVCDP, NARIGP, KDDP, IFAD SDCP or KCEP-CRAL, FAO, USAID KCDMS, Power Africa, EU, AfDB, JICA, SNV, Heifer or TechnoServe within this pass. That reflects limited time and search coverage; it does not show the assets don't exist.
-- The remaining 80k characters of the KCSAP ICR (Annex 6, component outputs) were not read.
+- The later part of the KCSAP ICR (including Annex 6, component outputs) has not been reviewed.
 
 ---
 

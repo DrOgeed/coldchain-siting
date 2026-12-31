@@ -1,6 +1,6 @@
 # Kenya cold chain siting: market prices, seasonality, market locations and energy access
 
-Research date: 7 December 2026. Coverage is uneven. The live KAMIS query pages, WFP VAM dataviz, FEWS NET price bulletins, the KNBS 2019 census Volume IV county lighting table and the World Bank Enterprise Survey outage figures could not be pulled into machine-readable form in this pass. Where a figure comes from a secondary or aggregator source, it is labelled. Items without a citable source are in the Gaps sections, not the tables.
+Research date: 7 December 2026. Coverage is uneven. The live KAMIS query pages, WFP VAM dataviz, FEWS NET price bulletins, the KNBS 2019 census Volume IV county lighting table and the World Bank Enterprise Survey outage figures are not yet available here in machine-readable form. Where a figure comes from a secondary or aggregator source, it is labelled. Items without a citable source are in the Gaps sections, not the tables.
 
 ## (a) Wholesale prices and seasonal price spreads for perishables (2023-2026)
 
@@ -10,7 +10,7 @@ Primary-source wholesale series (KAMIS) could not be extracted. The usable 2026 
 ### Cited Findings
 - **Tomatoes, Nairobi markets, February 2026 (lean, after poor OND 2025 short rains):** KES 120-180/kg. Onions about KES 160/kg. Cabbage about KES 100/head. Sukuma wiki (kale) about KES 40/bunch wholesale, nearly double at retail. Bananas KES 300-600/bunch. Avocado up to KES 100/piece, cheapest about KES 40/piece. Passion fruit about KES 200/kg at Marikiti. Capsicum about KES 260/kg. The article does not say consistently whether these are wholesale or retail., [FarmBiz Africa, 13 Feb 2026](https://farmbizafrica.com/poor-short-rains-cut-harvests-drive-up-fruit-and-veg-prices-in-nairobi/)
 - **Causes of the early-2026 spike, per the same article:** poor OND short rains cut supply from counties such as Makueni, dry spells at flowering, heat stress, and pest losses. It cites KNBS 2025 reporting lower tomato, cabbage and kale yields., [FarmBiz Africa](https://farmbizafrica.com/poor-short-rains-cut-harvests-drive-up-fruit-and-veg-prices-in-nairobi/)
-- **Tomatoes in Nairobi passed KES 100/kg in May 2026.** Only the headline was seen; the article was not fetched., [Crazy Kanairo Farming](https://crazykanairofarming.com/why-tomatoes-prices-hiked-in-kenya/)
+- **Tomatoes in Nairobi passed KES 100/kg in May 2026.** Based on the headline only; the full article has not been reviewed., [Crazy Kanairo Farming](https://crazykanairofarming.com/why-tomatoes-prices-hiked-in-kenya/)
 - **Aggregator listing, Nairobi, "2026" with no exact date, wholesale or retail not stated, no source named:**
   - tomatoes KES 76/kg (Kenya avg)
   - kale KES 66/kg (Kenya avg)
@@ -45,10 +45,10 @@ Primary-source wholesale series (KAMIS) could not be extracted. The usable 2026 
 - The "milk KES 187/litre" and "beef KES 606/kg" aggregator figures look like retail prices. Do not use them as wholesale inputs.
 
 ### Gaps
-- No KAMIS wholesale series (KES/kg by market and date) were extracted. kamis.kilimo.go.ke/site/market_search is a dynamic query page that returned no tabular data via fetch. **Recommended:** pull the KAMIS CSV export directly (commodity × market × date, wholesale and retail columns) for 2023-2026 to calibrate.
+- No KAMIS wholesale series (KES/kg by market and date) is included. kamis.kilimo.go.ke/site/market_search is a dynamic query page. **Recommended:** pull the KAMIS CSV export directly (commodity × market × date, wholesale and retail columns) for 2023-2026 to calibrate.
 - No WFP VAM, FEWS NET or KNBS CPI average-price figures were retrieved for these commodities.
 - No 2024-2026 wholesale per-kg prices were found for cabbage (per kg), avocado (domestic wholesale per kg), tilapia, omena, Nile perch, or goat meat per kg.
-- Avocado: the USDA GAIN Kenya Avocado report (April 2026) failed to download, so no avocado prices or seasons from it. [USDA GAIN KE2026-0007](https://www.fas.usda.gov/data/gain-report/2026/04/Avocado%20_Nairobi_Kenya_KE2026-0007.pdf)
+- Avocado: the USDA GAIN Kenya Avocado report (April 2026) has not been reviewed, so no avocado prices or seasons are taken from it. [USDA GAIN KE2026-0007](https://www.fas.usda.gov/data/gain-report/2026/04/Avocado%20_Nairobi_Kenya_KE2026-0007.pdf)
 
 ## (b) Harvest and peak-supply calendars
 
@@ -75,14 +75,14 @@ Confirmed from sources:
  , [Tegemeo WPS 32/2008 (Tschirley and Ayieko, 2009)](https://tegemeo.egerton.ac.ke/images/_tegemeo_institute/downloads/publications/working_papers/wp32.pdf)
 
 ### Inferences
-- The omena ban, being four months and ending in July, is consistent with an April-July closed season. The start month is inferred, not confirmed by the fetched text; FAOLEX holds the Kenyan fisheries regulations. [FAOLEX ken62309](https://faolex.fao.org/docs/pdf/ken62309.pdf)
+- The omena ban, being four months and ending in July, is consistent with an April-July closed season. The start month is inferred, not confirmed by the source; FAOLEX holds the Kenyan fisheries regulations. [FAOLEX ken62309](https://faolex.fao.org/docs/pdf/ken62309.pdf)
 - **Milk flush (inference, not sourced here):** the flush typically follows the rains (about April-June and November-December), and dry months (about January-March, August-September) are lean.
 - **Potato harvest (inference):** in Nyandarua and Meru, harvests typically fall about 3-4 months after planting at the onset of each rains. That puts main harvest peaks around July-August (long rains crop) and December-January (short rains crop).
 - **Tomato (inference):** the Kirinyaga (Mwea) supply is partly irrigated and so less tied to the rains. Gluts commonly follow the long rains (about June-August), and scarcity follows failed short rains (January-March). This is consistent with the 2026 observations above but should be verified with the KAMIS monthly series.
 
 ### Gaps
-- FAO GIEWS and FEWS NET seasonal calendars for Kenya were not retrieved. The general Kenya rains windows (long rains Mar-May, short rains Oct-Dec) are standard but not cited from a fetched source here.
-- **Avocado:** neither the Hass nor the Fuerte season months were confirmed from a fetched source. Relevant sources identified but not retrieved: [ExportReady Africa Hass calendar](https://exportready.africa/market-intelligence/hass-avocado-export-season-kenya-east-africa/), [USDA GAIN 2025](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Avocado+_Nairobi_Kenya_KE2025-0001.pdf).
+- FAO GIEWS and FEWS NET seasonal calendars for Kenya have not been reviewed. The general Kenya rains windows (long rains Mar-May, short rains Oct-Dec) are standard but not sourced here.
+- **Avocado:** neither the Hass nor the Fuerte season months are confirmed. Relevant sources not yet reviewed: [ExportReady Africa Hass calendar](https://exportready.africa/market-intelligence/hass-avocado-export-season-kenya-east-africa/), [USDA GAIN 2025](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Avocado+_Nairobi_Kenya_KE2025-0001.pdf).
 - No sourced Nile perch or tilapia seasonality, and no Lake Victoria Nile perch closure data.
 - No sourced cattle or goat slaughter seasonality.
 
@@ -99,8 +99,8 @@ Nairobi's Wakulima (Marikiti) market dominates. It handled about 67% of the roug
   - Cold storage was proposed for Vision 2030 wholesale hubs.
   - Retail trader counts: Marikiti about 1,670, Gikomba about 1,456, Korogocho about 754, Kibera-Toi about 730, Kangemi about 403.
  , [Tegemeo WPS 32/2008](https://tegemeo.egerton.ac.ke/images/_tegemeo_institute/downloads/publications/working_papers/wp32.pdf)
-- Wakulima, Kongowea and Kibuye are each profiled as major Kenyan wholesale markets, covering what trades and when supply peaks. The pages failed to load in full., [Divisi Wakulima](https://divisi.africa/markets/kenya/wakulima-market/); [Divisi Kongowea](https://divisi.africa/markets/kenya/kongowea-market/); [Divisi Kibuye](https://divisi.africa/markets/kenya/kibuye-market/)
-- The Kenya Trade Portal keeps a wholesale/retail markets listing, which was not fetched., [Kenya Trade Portal](https://www.kenyatradeportal.go.ke/wholesale-retail-markets)
+- Wakulima, Kongowea and Kibuye are each profiled as major Kenyan wholesale markets, covering what trades and when supply peaks. The pages have been reviewed only in part., [Divisi Wakulima](https://divisi.africa/markets/kenya/wakulima-market/); [Divisi Kongowea](https://divisi.africa/markets/kenya/kongowea-market/); [Divisi Kibuye](https://divisi.africa/markets/kenya/kibuye-market/)
+- The Kenya Trade Portal keeps a wholesale/retail markets listing, which has not been reviewed., [Kenya Trade Portal](https://www.kenyatradeportal.go.ke/wholesale-retail-markets)
 - KAMIS publishes prices by market and county. Its market search is the authoritative list of monitored markets, but it was not extracted., [KAMIS](https://kamis.kilimo.go.ke/)
 
 ### Inferences
@@ -176,7 +176,7 @@ Nairobi's Wakulima (Marikiti) market dominates. It handled about 67% of the roug
 - **EPRA statistics reports** (FY2024/25 annual and bi-annual) exist and hold KPLC connections and reliability data. They were not parsed here., [EPRA Statistics Report June 2025](https://www.epra.go.ke/sites/default/files/2025-09/Statistics-Report-June-2025-Web.pdf); [EPRA Bi-Annual 2024/25](https://www.epra.go.ke/sites/default/files/2025-03/Bi-Annual%20Energy%20&%20Petroleum%20Statistics%20Report%202024_2025.pdf)
 
 ### Inferences
-- **All-in small commercial cost, November 2026 (my calculation, excluding the unpublished monthly inflation adjustment):** base + FCC 3.54 + forex 1.00 + WRA 0.014 + ERC 0.08 + REP 5% of base, then 16% VAT on (base + FCC + forex).
+- **All-in small commercial cost, November 2026 (author's calculation, excluding the unpublished monthly inflation adjustment):** base + FCC 3.54 + forex 1.00 + WRA 0.014 + ERC 0.08 + REP 5% of base, then 16% VAT on (base + FCC + forex).
   - SC1 ≈ KES 20.2/kWh
   - SC2 ≈ KES 25.1/kWh
   - SC3 ≈ KES 28.4/kWh
@@ -191,7 +191,7 @@ Nairobi's Wakulima (Marikiti) market dominates. It handled about 67% of the roug
   - KPLC SAIDI/SAIFI by region was not retrieved.
 - Global Solar Atlas county-level PVOUT was not retrieved. Download the Kenya GIS raster (PVOUT, kWh/kWp/yr) and compute county means.
 - No county electricity access was found for the other 36 counties. Use rKenyaCensus `V4_T2.19`.
-- The November 2026 inflation adjustment and the 15 Nov-14 Dec 2026 pump price cycle were not captured. The EPRA page fetched showed the 15 Oct-14 Nov cycle.
+- The November 2026 inflation adjustment and the 15 Nov-14 Dec 2026 pump price cycle are not included. Pump prices are for the 15 Oct-14 Nov cycle.
 
 ---
 

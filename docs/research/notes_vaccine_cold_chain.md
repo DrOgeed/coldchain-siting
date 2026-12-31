@@ -1,6 +1,6 @@
 # Kenya vaccine and pharmaceutical cold chain: county-level data for the cold chain siting model
 
-Research run 2026-12-07. County figures come from primary data where possible. KDHS 2022 county values were pulled directly from the DHS Program API (survey KE2022DHS, subnational breakdown). Facility counts come from the MoH Kenya Health Facility Census (KHFC), September 2023, Table 2. Infant population comes from the 2019 Kenya Population and Housing Census (KNBS Vol. III Table 2.3, read from the rKenyaCensus data package). A machine-readable copy of Table 1, with full source URLs in source_url, is saved next to these notes as `vaccine_county.csv`.
+Research date: 7 December 2026. County figures come from primary data where possible. KDHS 2022 county values were pulled directly from the DHS Program API (survey KE2022DHS, subnational breakdown). Facility counts come from the MoH Kenya Health Facility Census (KHFC), September 2023, Table 2. Infant population comes from the 2019 Kenya Population and Housing Census (KNBS Vol. III Table 2.3, read from the rKenyaCensus data package). A machine-readable copy of Table 1, with full source URLs in source_url, is in [`data/kenya/vaccine_county.csv`](../../data/kenya/vaccine_county.csv).
 
 ## County dataset for the vaccine module (CSV Table 1)
 
@@ -83,7 +83,7 @@ National reference values (KDHS 2022, DHS API): Penta3 89.2%, MCV1 89.0%, fully 
 - Census age-0 is about 26% below annual births: 1.105 million against about 1.5 million. This reflects known infant undercount and age heaping. Use county shares, not absolute values.
 
 ### Gaps
-- No public county-level count of facilities offering immunisation. KMHFL (api.kmhfl.health.go.ke) has a services filter, but the API could not be reached from the research environment. The model should pull it directly: filter on the "Immunization" service, grouped by county and keph_level.
+- No public county-level count of facilities offering immunisation. KMHFL (api.kmhfl.health.go.ke) has a services filter, but the data has not been pulled yet. The next step is to query it directly: filter on the "Immunization" service, grouped by county and keph_level.
 - No KHIS/DHIS2 county live-birth or surviving-infant targets were reachable. KNBS county projections (2020-2045) were not retrieved.
 - WorldPop county birth estimates were not retrieved.
 

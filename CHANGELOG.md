@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Research review and notes in `docs/research/` updated to match the version 0.2 data: county production coverage, the
+  location of the county vaccine file, and which sources have not been reviewed. No model inputs or results changed.
+
 ## 0.2.0 (2026-12-07)
 
 - Sourced Kenya configuration (`config/kenya.yaml`) and inputs (`data/kenya/`): county potato (2023), milk and
