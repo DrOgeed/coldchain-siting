@@ -3,7 +3,7 @@
 Conventions used throughout:
 - Conversion rate for late 2026: **KES 130 / USD**. Basis: the shilling crossed KES 130/USD in late November 2026 ([Kenyans.co.ke, Nov 2026](https://www.kenyans.co.ke/news/129539-kenyan-shilling-crosses-ksh130-against-us-dollar-amid-growing-pressure); [Kenya Times, 20 Nov 2026](https://thekenyatimes.com/business/kenyan-shilling-hits-ksh130-against-us-dollar-for-first-time-in-7-months/)). CBK's rate was 129.62 on 17 Sep 2026 ([CBK Weekly Bulletin, 18 Sep 2026](https://www.centralbank.go.ke/uploads/weekly_bulletin/1596007887_Weekly%20CBK%20Bulletin%2018%20September%202026_260918_161546.pdf)). Most figures from before 2024 were reported at about KES 100/USD (E4A 2023 uses "KES 50 (~US$0.5)"). So converting old USD capex at 130 also inflates it for later shilling depreciation. Converted KES values are labelled "@130".
 - Evidence quality tags: peer-reviewed / donor (incl. think tank, multilateral, CGIAR discussion paper) / company / press / regulator.
-- "E4A 2023" = Efficiency for Access Coalition (PManifold & Intellecap for CLASP), *Assessment of the Cold Chain Market in Kenya*, March 2023, 51 pp. I read it in full, including the annexes on fruit and vegetables (FFV), dairy, meat and fish. The URL in the brief (storage.googleapis.com/e4a-website-assets/...) now returns "NoSuchBucket". The live copy is at https://efficiencyforaccess.org/wp-content/uploads/Assessment-of-the-Cold-Chain-Market-in-Kenya.pdf.
+- "E4A 2023" = Efficiency for Access Coalition (PManifold & Intellecap for CLASP), *Assessment of the Cold Chain Market in Kenya*, March 2023, 51 pp., including the annexes on fruit and vegetables (FFV), dairy, meat and fish. Available at https://efficiencyforaccess.org/wp-content/uploads/Assessment-of-the-Cold-Chain-Market-in-Kenya.pdf.
 
 ---
 
@@ -89,7 +89,7 @@ refrigerant,all,NA,NA,NA,NA,NA,Kenya,NA,NA,"GAP: no technology-specific refriger
 - The roughly 1 kWh per tonne-day for PCM solar rooms is a manufacturer figure. For grid rooms the model should use a distinct, higher assumption. None was sourced, so it should be flagged as an engineering assumption rather than a benchmark.
 
 ### Gaps
-- No Kenyan sourced capex, opex or energy for **grid 10-30 t rooms**, **hybrid rooms**, **50-200 t cold stores**, **container/mobile units**, or **ice makers** (capex). The CLASP "Key cold chain infrastructure markets Nigeria Kenya" and Carbon Trust TEA technical pages could not be fetched (tool limit hit). Likewise the World Bank/FAO 2023 agro-logistics report (not located), the GIZ WE4F cold room brochure, and the E4A low-carbon cold room blueprint.
+- No Kenyan sourced capex, opex or energy for **grid 10-30 t rooms**, **hybrid rooms**, **50-200 t cold stores**, **container/mobile units**, or **ice makers** (capex). The CLASP "Key cold chain infrastructure markets Nigeria Kenya" and Carbon Trust TEA technical pages have not been reviewed. Nor have the World Bank/FAO 2023 agro-logistics report (not located), the GIZ WE4F cold room brochure, and the E4A low-carbon cold room blueprint.
 - The GCCA Kenya Cold Chain Assessment (2018) was read. It contains no cost or tariff tables, only qualitative findings on outages and backup-generator dependence, [GCCA 2018](https://www.gcca.org/system/files/Kenya%20Cold%20Chain%20Assessment%20final%20report%202%2016%2018.pdf)
 - No measured holdover hours for agricultural cold rooms, and no refrigerant inventory by technology.
 
@@ -245,7 +245,7 @@ capex_unit,bulk_milk_cooler_by_size_500/1000/3000/5000L,NA,NA,NA,KES,NA,Kenya,NA
 ## Q4. What is the observed evidence on utilisation and failure?
 
 ### Takeaway
-The only rigorous utilisation measurement found is IFPRI's NE Nigeria ColdHubs evaluation: **53% average** occupancy of 7 solar rooms (March 2021), ranging **15-89%** across markets and counting horticulture only. In Kenya the evidence is of idle public assets: only about 80 of 180 procured coolers installed, only 1 of 5 government coastal fish cold rooms operating regularly, and only 2 of 25 landing-site cold rooms usable. I could not verify the "Rwanda 19% average utilisation" figure. In the IFPRI table, 19% is the occupancy of one Nigerian market's cold room, so the figure may be a mis-citation.
+The only rigorous utilisation measurement found is IFPRI's NE Nigeria ColdHubs evaluation: **53% average** occupancy of 7 solar rooms (March 2021), ranging **15-89%** across markets and counting horticulture only. In Kenya the evidence is of idle public assets: only about 80 of 180 procured coolers installed, only 1 of 5 government coastal fish cold rooms operating regularly, and only 2 of 25 landing-site cold rooms usable. The "Rwanda 19% average utilisation" figure could not be verified. In the IFPRI table, 19% is the occupancy of one Nigerian market's cold room, so the figure may be a mis-citation.
 
 ### Cited Findings
 - Seven ColdHubs rooms (3 t each) stored about 11 t of horticultural produce on an average day, 53% of maximum capacity. Per-market utilisation on horticulture alone was 89%, 19%, 43%, 15% and so on. Actual occupancy is higher because meat and drinks are also stored, [Takeshima et al. 2021, Appendix B, Table 17](https://cgspace.cgiar.org/server/api/core/bitstreams/491a407f-1bae-40b5-9da7-7cf251403f89/content)
